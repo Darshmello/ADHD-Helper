@@ -1,0 +1,199 @@
+/* Settings screen */
+
+.settings-page {
+  display: block;
+}
+
+.settings-header {
+  margin-bottom: 24px;
+}
+
+.settings-header h1 {
+  margin: 0 0 4px 0;
+  font-size: 28px;
+}
+
+.settings-section h2 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.settings-section > p.muted {
+  margin: -4px 0 16px 0;
+}
+
+.kill-type-list,
+.metric-def-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px 0;
+}
+
+.kill-type-row,
+.metric-def-row {
+  display: grid;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.kill-type-row {
+  grid-template-columns: 56px 1fr auto auto;
+}
+
+.metric-def-row {
+  grid-template-columns: 1fr 1fr 1fr auto auto;
+}
+
+.metric-def-row.archived {
+  grid-template-columns: 1fr 1fr auto;
+}
+
+.kill-type-row input,
+.metric-def-row input {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.kill-type-row input:focus,
+.metric-def-row input:focus {
+  outline: none;
+  border-color: var(--accent-dim);
+}
+
+.kt-glyph {
+  text-align: center;
+  font-size: 18px;
+}
+
+.kill-type-add .row,
+.metric-add .row {
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.kill-type-add input,
+.metric-add input {
+  flex: 1;
+  min-width: 120px;
+  padding: 8px 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.archived-list summary {
+  margin: 12px 0 8px 0;
+}
+
+.quotes-pool,
+.prompt-template {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  resize: vertical;
+  margin: 8px 0;
+}
+
+.quotes-pool:focus,
+.prompt-template:focus {
+  outline: none;
+  border-color: var(--accent-dim);
+}
+
+.pomo-status,
+.cal-status,
+.groq-status,
+.quotes-status,
+.prompt-status {
+  margin: 0;
+  font-size: 13px;
+}
+
+.pomo-status.success,
+.cal-status.success,
+.groq-status.success,
+.quotes-status.success,
+.prompt-status.success {
+  color: var(--accent);
+}
+
+.pomo-status.error,
+.cal-status.error,
+.groq-status.error,
+.quotes-status.error,
+.prompt-status.error {
+  color: var(--error);
+}
+
+.app-nav {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.app-nav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 14px;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.app-nav a.active,
+.app-nav a:hover {
+  color: var(--accent);
+  background: rgba(90, 240, 122, 0.06);
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.toggle-row input[type="checkbox"] {
+  accent-color: var(--accent);
+  width: 16px;
+  height: 16px;
+}
+
+.ignored-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ignored-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}

@@ -1,0 +1,265 @@
+/* Kill Tracker — dopamine engine UI */
+
+.kill-tracker-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.kill-quote {
+  margin: 6px 0 0 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-style: italic;
+  max-width: 480px;
+}
+
+.kill-stats {
+  display: flex;
+  gap: 20px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 64px;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  line-height: 1.1;
+}
+
+.stat-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.kill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.kill-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 14px 16px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 80ms ease, background 80ms ease;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.kill-btn:hover {
+  border-color: var(--accent-dim);
+}
+
+.kill-btn:active {
+  background: #1f2a22;
+  border-color: var(--accent);
+}
+
+.kill-glyph {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.kill-label {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.today-kills {
+  margin-bottom: 24px;
+}
+
+.today-kills h3 {
+  margin-bottom: 8px;
+}
+
+.today-kills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.today-kill-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.today-kill-label {
+  flex: 1;
+  font-weight: 500;
+}
+
+.today-kill-time {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.today-kill-delete {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.heatmap-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.heatmap-head h3 {
+  margin: 0;
+}
+
+.heatmap-total {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.heatmap-years {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.heatmap-year-tab {
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: border-color 80ms ease, color 80ms ease, background 80ms ease;
+}
+
+.heatmap-year-tab:hover {
+  border-color: var(--accent-dim);
+  color: var(--text);
+}
+
+.heatmap-year-tab.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #0a0a0a;
+  font-weight: 600;
+}
+
+.heatmap-scroll {
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.heatmap-container {
+  min-width: max-content;
+}
+
+.kill-heatmap {
+  display: block;
+}
+
+.heatmap-month-label,
+.heatmap-dow-label {
+  fill: var(--text-muted);
+  font-size: 10px;
+  font-family: inherit;
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.legend-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.legend-swatch.bucket-0 {
+  background: #1e1e1e;
+}
+
+.legend-swatch.bucket-1 {
+  background: #1a4d2e;
+}
+
+.legend-swatch.bucket-2 {
+  background: #2d8a4e;
+}
+
+.legend-swatch.bucket-3 {
+  background: #5af07a;
+}
+
+/* Kill confirmation cue — one brief flash, no decorative animation */
+.kill-cue-flash {
+  animation: kill-flash 120ms ease-out;
+}
+
+@keyframes kill-flash {
+  0% {
+    box-shadow: inset 0 0 0 0 transparent;
+  }
+  40% {
+    box-shadow: inset 0 0 0 3px var(--accent);
+  }
+  100% {
+    box-shadow: inset 0 0 0 0 transparent;
+  }
+}
+
+@media (min-width: 1280px) {
+  .kill-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .kill-tracker-header {
+    flex-direction: column;
+  }
+
+  .kill-stats {
+    width: 100%;
+    justify-content: space-around;
+  }
+}

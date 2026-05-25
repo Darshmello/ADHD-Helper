@@ -1,0 +1,135 @@
+/* Daily Check-in strip */
+
+.daily-checkin {
+  margin-bottom: 20px;
+}
+
+.daily-checkin-hint {
+  margin: -8px 0 16px 0;
+  font-size: 13px;
+}
+
+.daily-checkin-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.metric-block {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.metric-block:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.metric-name {
+  margin: 0 0 10px 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.metric-day-row {
+  margin-bottom: 10px;
+}
+
+.metric-day-row:last-child {
+  margin-bottom: 0;
+}
+
+.metric-day-row.retro {
+  opacity: 0.55;
+}
+
+.metric-day-row.retro:hover,
+.metric-day-row.retro:focus-within {
+  opacity: 0.85;
+}
+
+.metric-day-label {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.metric-scale {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.metric-endpoint {
+  font-size: 12px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  min-width: 52px;
+}
+
+.metric-endpoint.low {
+  text-align: right;
+}
+
+.metric-endpoint.high {
+  text-align: left;
+}
+
+.metric-buttons {
+  display: flex;
+  gap: 6px;
+  flex: 1;
+  justify-content: center;
+  min-width: 180px;
+}
+
+.metric-value-btn {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-input);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: border-color 80ms ease, background 80ms ease, color 80ms ease;
+}
+
+.metric-value-btn:hover {
+  border-color: var(--accent-dim);
+}
+
+.metric-value-btn.selected {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+@media (max-width: 480px) {
+  .metric-scale {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .metric-endpoint {
+    min-width: 0;
+    text-align: center;
+  }
+
+  .metric-buttons {
+    justify-content: space-between;
+  }
+
+  .metric-value-btn {
+    flex: 1;
+    max-width: 48px;
+  }
+}

@@ -1,0 +1,243 @@
+/* Weekly Coach Review */
+
+.weekly-review .review-hint {
+  margin: -8px 0 16px 0;
+}
+
+.review-gate {
+  padding: 16px;
+  background: var(--bg-input);
+  border-radius: var(--radius);
+  border: 1px dashed var(--border);
+}
+
+.review-scales {
+  border: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.review-scales legend {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.review-scale {
+  margin-bottom: 16px;
+}
+
+.review-scale-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.review-scale-label {
+  font-weight: 500;
+}
+
+.review-scale-ends {
+  font-size: 13px;
+}
+
+.review-scale-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.scale-btn {
+  min-width: 40px;
+  padding: 8px 0;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.scale-btn:hover {
+  border-color: var(--accent-dim);
+}
+
+.scale-btn.selected {
+  background: #1f2a22;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.brain-dump,
+.prompt-template {
+  width: 100%;
+  padding: 10px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.brain-dump:focus,
+.prompt-template:focus {
+  outline: none;
+  border-color: var(--accent-dim);
+}
+
+.review-actions {
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.review-status {
+  margin: 0;
+  font-size: 13px;
+}
+
+.review-status.success {
+  color: var(--accent);
+}
+
+.review-status.error {
+  color: var(--error);
+}
+
+.review-output {
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.review-markdown {
+  white-space: pre-wrap;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.review-settings {
+  margin-top: 8px;
+}
+
+.review-history {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.review-history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.review-history-list li {
+  margin-bottom: 6px;
+}
+
+.calendar-hint {
+  margin: -8px 0 12px 0;
+}
+
+.event-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.event-done-checkbox {
+  margin-top: 3px;
+  accent-color: var(--accent);
+}
+
+.event-body {
+  flex: 1;
+}
+
+li.event.event-done {
+  border-left-color: var(--accent);
+  opacity: 0.85;
+}
+
+li.event.event-done .event-summary {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.event-ignore-btn {
+  margin-left: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  align-self: center;
+}
+
+li.event {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+li.event .event-row {
+  flex: 1;
+}
+
+.calendar-ignored-note {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.review-calendar-preview {
+  margin: 20px 0;
+  padding: 12px 16px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.review-calendar-preview h3 {
+  margin: 0 0 8px 0;
+}
+
+.review-calendar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.review-calendar-item {
+  display: flex;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.review-calendar-item:last-child {
+  border-bottom: none;
+}
+
+.review-calendar-item .event-time {
+  flex: 0 0 170px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+
+.review-calendar-item.event-done .event-summary {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.review-no-key {
+  margin: 12px 0;
+  padding: 10px 12px;
+  background: rgba(240, 198, 116, 0.08);
+  border-left: 3px solid var(--warning);
+  border-radius: 6px;
+}
